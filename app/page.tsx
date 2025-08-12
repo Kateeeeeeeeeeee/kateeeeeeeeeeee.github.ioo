@@ -43,7 +43,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image src="/minimalist-fashion-model.png" alt="Fashion Hero" fill className="object-cover" priority />
+          <div className="w-full h-full bg-gradient-to-br from-gray-900 to-gray-700" />
           <div className="absolute inset-0 bg-black/40" />
         </div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -103,13 +103,9 @@ export default function HomePage() {
               </div>
             </div>
             <div className="relative">
-              <Image
-                src="/modern-fashion-atelier.png"
-                alt="Our Story"
-                width={500}
-                height={600}
-                className="rounded-lg shadow-2xl"
-              />
+              <div className="w-full h-96 bg-gradient-to-br from-gray-200 to-gray-400 rounded-lg shadow-2xl flex items-center justify-center">
+                <span className="text-gray-600 text-lg">회사 이미지</span>
+              </div>
             </div>
           </div>
         </div>
@@ -129,13 +125,9 @@ export default function HomePage() {
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="group cursor-pointer overflow-hidden border-0 shadow-lg hover:shadow-xl transition-all duration-300">
               <div className="relative overflow-hidden">
-                <Image
-                  src="/elegant-womens-formal-wear.png"
-                  alt="Women's Collection"
-                  width={300}
-                  height={400}
-                  className="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
-                />
+                <div className="w-full h-80 bg-gradient-to-br from-pink-100 to-pink-300 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+                  <span className="text-pink-700 text-lg font-medium">Women's Collection</span>
+                </div>
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300" />
                 <div className="absolute bottom-4 left-4 text-white">
                   <h3 className="text-xl font-semibold mb-1">Women's Collection</h3>
@@ -145,13 +137,9 @@ export default function HomePage() {
             </Card>
             <Card className="group cursor-pointer overflow-hidden border-0 shadow-lg hover:shadow-xl transition-all duration-300">
               <div className="relative overflow-hidden">
-                <Image
-                  src="/sophisticated-mens-business-casual.png"
-                  alt="Men's Collection"
-                  width={300}
-                  height={400}
-                  className="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
-                />
+                <div className="w-full h-80 bg-gradient-to-br from-blue-100 to-blue-300 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+                  <span className="text-blue-700 text-lg font-medium">Men's Collection</span>
+                </div>
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300" />
                 <div className="absolute bottom-4 left-4 text-white">
                   <h3 className="text-xl font-semibold mb-1">Men's Collection</h3>
@@ -161,13 +149,9 @@ export default function HomePage() {
             </Card>
             <Card className="group cursor-pointer overflow-hidden border-0 shadow-lg hover:shadow-xl transition-all duration-300">
               <div className="relative overflow-hidden">
-                <Image
-                  src="/luxury-accessories-display.png"
-                  alt="Accessories Collection"
-                  width={300}
-                  height={400}
-                  className="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
-                />
+                <div className="w-full h-80 bg-gradient-to-br from-amber-100 to-amber-300 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+                  <span className="text-amber-700 text-lg font-medium">Accessories Collection</span>
+                </div>
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300" />
                 <div className="absolute bottom-4 left-4 text-white">
                   <h3 className="text-xl font-semibold mb-1">Accessories</h3>
@@ -251,13 +235,9 @@ export default function HomePage() {
               </div>
             </div>
             <div className="relative">
-              <Image
-                src="/luxury-fashion-store.png"
-                alt="Global Network"
-                width={600}
-                height={500}
-                className="rounded-lg shadow-2xl"
-              />
+              <div className="w-full h-96 bg-gradient-to-br from-gray-100 to-gray-300 rounded-lg shadow-2xl flex items-center justify-center">
+                <span className="text-gray-600 text-lg">글로벌 매장 이미지</span>
+              </div>
             </div>
           </div>
         </div>
